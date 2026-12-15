@@ -70,7 +70,7 @@ pyparsing==3.2.1
 pyperclip==1.9.0
 pysonar==1.1.0.2035
 pyspnego==0.11.2
-PyYAML==6.0.2
+PyYAML==6.0.5
 requests==2.32.4
 responses==0.25.6
 rich==14.1.0
