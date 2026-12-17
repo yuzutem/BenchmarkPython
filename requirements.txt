@@ -1,7 +1,7 @@
 aiocache==0.12.2
 aiohappyeyeballs==2.6.1
 aiohttp==3.10.11
-aioquic==1.2.0
+aioquic==1.8.0
 aiosignal==1.4.0
 aiosqlite==0.20.0
 anyio==4.10.0
